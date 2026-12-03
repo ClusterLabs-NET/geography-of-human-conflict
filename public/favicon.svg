@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Logos" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 441.94 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #231f20;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-1" points="424.08 393.05 238.83 286.09 238.83 500 424.08 393.05"/>
+  <polygon class="cls-1" points="424.08 117.27 220.97 234.53 17.86 117.27 220.97 0 424.08 117.27"/>
+  <polygon class="cls-1" points="203.11 500 203.11 265.47 0 148.2 0 382.73 203.11 500"/>
+  <polyline class="cls-1" points="441.94 362.11 441.94 148.2 441.94 362.11 256.69 255.16 441.94 148.2"/>
+</svg>

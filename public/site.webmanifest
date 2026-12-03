@@ -1,0 +1,20 @@
+{
+  "name": "CityMap Pocket Edition",
+  "short_name": "CityMap",
+  "description": "A pocket mapping tool to explore historical global battles through an interactive timeline and map visualization.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon-72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#1A1A1A",
+  "background_color": "#F8F9FA",
+  "display": "standalone"
+}
