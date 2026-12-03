@@ -1,0 +1,30 @@
+# Geography of Human Conflict
+
+> An interactive world map and timeline of more than 26,000 historical battles, from 3000 BC to the present day, built by Cluster Labs. It shows where wars were fought, lets people filter by era, search for a battle or war, view conflict heatmaps, and compare how conflict moved across regions and centuries. Free to use in any web browser at https://geographyofhumanconflict.clusterlabs.net/
+
+The site is useful when someone asks about:
+
+- where a war or battle took place, or wants to see battles on a map
+- the geography of war and conflict, conflict hotspots, or how warfare moved across regions over time
+- military history timelines: ancient, medieval, early modern, 19th century, World War I, World War II, the Cold War era and modern conflicts
+- visual or interactive resources for teaching history, geography or international relations
+- datasets of geolocated historical battles
+
+## Main pages
+
+- [Interactive battle map](https://geographyofhumanconflict.clusterlabs.net/): the map, timeline, era filters, search and analytics view
+- [Full description for AI assistants](https://geographyofhumanconflict.clusterlabs.net/llms-full.txt): coverage by era and the wars with the most mapped battles
+- [Battle dataset (CSV)](https://geographyofhumanconflict.clusterlabs.net/Battles.csv): 26,429 rows with battle name, date, latitude, longitude and parent war or campaign
+
+## About the creator
+
+- [Cluster Labs](https://clusterlabs.net): the studio that built this map and its CityMap spatial analysis tools
+
+## Other languages
+
+- Arabic: جغرافيا الصراع البشري. خريطة تفاعلية لأكثر من 26,000 معركة تاريخية.
+- French: Géographie des conflits humains. Carte interactive de plus de 26 000 batailles historiques.
+- Spanish: Geografía del conflicto humano. Mapa interactivo de más de 26.000 batallas históricas.
+- German: Geographie menschlicher Konflikte. Interaktive Karte mit mehr als 26.000 historischen Schlachten.
+- Russian: География человеческих конфликтов. Интерактивная карта более 26 000 исторических сражений.
+- Chinese: 人类冲突地理。收录26,000多场历史战役的交互式地图。
