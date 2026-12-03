@@ -1,0 +1,26 @@
+# Geography of Human Conflict, by Cluster Labs (https://clusterlabs.net)
+# All crawlers, including search engines and AI assistants, are welcome.
+
+User-agent: *
+Allow: /
+
+# AI assistant and AI search crawlers: explicitly allowed so answers about
+# wars, battles and conflict geography can cite this site.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://geographyofhumanconflict.clusterlabs.net/sitemap.xml

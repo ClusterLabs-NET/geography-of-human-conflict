@@ -1,4 +1,7 @@
-export const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID;
+// Falls back to the production GA4 property so analytics keeps working even if
+// the build variable is missing. Dev builds stay untracked unless the variable is set.
+export const GA_MEASUREMENT_ID: string | undefined =
+  import.meta.env.VITE_GA_MEASUREMENT_ID || (import.meta.env.PROD ? 'G-QBP92HCJGY' : undefined);
 
 declare global {
   interface Window {
@@ -44,17 +47,18 @@ export const initGA = () => {
   };
   window.gtag('js', new Date());
 
-  // Disable automatic pageview measurement to handle it manually in the SPA
-  // Add debug_mode: true for verification
+  // Disable automatic pageview measurement to handle it manually in the SPA.
+  // debug_mode is only on in dev, so production traffic is not flagged as
+  // developer traffic (which GA4 data filters can exclude from reports).
   window.gtag('config', GA_MEASUREMENT_ID, {
     send_page_view: false,
-    debug_mode: true,
+    ...(isDev ? { debug_mode: true } : {}),
   });
 
   // Verification layer
   window.__GA_READY__ = true;
   window.__GA_MEASUREMENT_ID__ = GA_MEASUREMENT_ID;
-  console.log(`[GA] initialized ${GA_MEASUREMENT_ID}`);
+  if (isDev) console.log(`[GA] initialized ${GA_MEASUREMENT_ID}`);
 };
 
 /**
@@ -67,9 +71,10 @@ export const pageview = (path: string, title?: string) => {
   
   const pageTitle = title || document.title;
   window.gtag('event', 'page_view', {
+    page_location: `${window.location.origin}${path}`,
     page_path: path,
     page_title: pageTitle,
-    debug_mode: true,
+    ...(isDev ? { debug_mode: true } : {}),
   });
 
   if (isDev) console.log(`[GA] page_view sent: ${path} (${pageTitle})`);

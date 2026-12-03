@@ -1,7 +1,7 @@
 {
-  "name": "CityMap Pocket Edition",
-  "short_name": "CityMap",
-  "description": "A pocket mapping tool to explore historical global battles through an interactive timeline and map visualization.",
+  "name": "Geography of Human Conflict",
+  "short_name": "Conflict Map",
+  "description": "Interactive world map and timeline of more than 26,000 historical battles, from 3000 BC to today. By Cluster Labs.",
   "icons": [
     {
       "src": "/favicon.svg",
@@ -14,6 +14,7 @@
       "type": "image/png"
     }
   ],
+  "start_url": "/",
   "theme_color": "#1A1A1A",
   "background_color": "#F8F9FA",
   "display": "standalone"
